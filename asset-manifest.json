@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/option-analytics-terminal/static/js/main.7e5f681b.js",
+    "index.html": "/option-analytics-terminal/index.html",
+    "main.7e5f681b.js.map": "/option-analytics-terminal/static/js/main.7e5f681b.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.7e5f681b.js"
+  ]
+}
